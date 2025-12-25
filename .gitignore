@@ -1,0 +1,24 @@
+# Eclipse project files
+/.classpath
+/.project
+/.settings/
+
+# Java build output
+/bin/
+/out/
+
+# IDE-specific files
+/.idea/
+/*.iml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Maven/Gradle build files (if applicable)
+/target/
+/build/
+
+# Temporary files
+*.log
+*.tmp
